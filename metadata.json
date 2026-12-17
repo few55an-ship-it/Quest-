@@ -1,0 +1,8 @@
+{
+  "name": "Remix منشئ الأسئلة",
+  "description": "تطبيق المعلم العراقي لإنشاء وتنسيق نماذج أسئلة الامتحانات المدرسية والوزارية وفق المنهج العراقي وتصديرها بصيغتي Word و PDF",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

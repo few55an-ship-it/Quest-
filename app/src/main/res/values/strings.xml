@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">منشئ الأسئلة</string>
+    <string name="app_subtitle">مساعد المعلم العراقي لوضع الأسئلة المدرسية والوزارية</string>
+    <string name="tab_builder">إعداد الامتحان</string>
+    <string name="tab_preview">الورقة الرسمية</string>
+    <string name="tab_saved">النماذج المحفوظة</string>
+    <string name="generate_exam_cta">توليد نموذج الأسئلة الرسمي</string>
+    <string name="export_word_cta">تنزيل Word (.docx)</string>
+    <string name="export_pdf_cta">تنزيل PDF (.pdf)</string>
+    <string name="share_file_cta">مشاركة الملف</string>
+    <string name="open_file_cta">فتح الملف</string>
+</resources>
